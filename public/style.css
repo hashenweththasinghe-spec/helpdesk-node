@@ -1,0 +1,132 @@
+/* Body & Background */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #f0f0f0;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Headings */
+h2 {
+  text-align: center;
+  color: #ffcc00;
+  text-shadow: 2px 2px 10px #000;
+  margin-bottom: 30px;
+}
+
+/* Form Styling */
+form {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 500px;
+  margin: 0 auto 30px auto;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+input, textarea, select, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+/* Buttons */
+button {
+  background: #ffcc00;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #e6b800;
+  transform: scale(1.05);
+}
+
+/* Card Container */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Ticket Card */
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 15px;
+  width: 280px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.1), 0 0 40px rgba(0,0,0,0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 30px rgba(255,255,255,0.2), 0 0 50px rgba(0,0,0,0.7);
+}
+
+.card h3 {
+  color: #ffcc00;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.actions button {
+  background: #ffcc00;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.actions button:hover {
+  background: #e6b800;
+  transform: scale(1.1);
+}
+
+/* Priority Colors */
+.low .priority { color: #00ff99; font-weight: bold; }
+.medium .priority { color: #ff9900; font-weight: bold; }
+.high .priority { color: #ff3300; font-weight: bold; }
+
+/* Status Styling */
+.status {
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.1);
+  font-weight: bold;
+}
+
+/* Links */
+a {
+  display: block;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #fff;
+  text-shadow: 1px 1px 5px #000;
+}
